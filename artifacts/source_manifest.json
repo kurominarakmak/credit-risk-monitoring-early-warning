@@ -1,0 +1,144 @@
+{
+  "release": "R48-S",
+  "generated_at": "2026-12-11",
+  "source": "Freddie Mac Single-Family Loan-Level Dataset sample",
+  "vintages": [
+    2005,
+    2007,
+    2008,
+    2009,
+    2010,
+    2016,
+    2019,
+    2020,
+    2022
+  ],
+  "files": [
+    {
+      "vintage": 2005,
+      "kind": "origination",
+      "filename": "sample_orig_2005.txt",
+      "bytes": 6418225,
+      "sha256": "4c3699a46afa75272e31af9a6a3d0eb48e40e8cf5e9c1ceff07b0f0c33da4f53"
+    },
+    {
+      "vintage": 2005,
+      "kind": "performance",
+      "filename": "sample_perf_2005.txt",
+      "bytes": 447592535,
+      "sha256": "b967e463d926465d5129e46917014ee7922e3d0d01366759e5983faf74213931"
+    },
+    {
+      "vintage": 2007,
+      "kind": "origination",
+      "filename": "sample_orig_2007.txt",
+      "bytes": 6390439,
+      "sha256": "94ea24e3502fb31466ea89c3c94f7a1d70d64ae3466288d0a6f5ce2286fbc687"
+    },
+    {
+      "vintage": 2007,
+      "kind": "performance",
+      "filename": "sample_perf_2007.txt",
+      "bytes": 348461816,
+      "sha256": "058513efa491d3309a9d981f48c8561c37da40c42f93f2ef1e7c556d366d2173"
+    },
+    {
+      "vintage": 2008,
+      "kind": "origination",
+      "filename": "sample_orig_2008.txt",
+      "bytes": 6367690,
+      "sha256": "1bbe0bb8af5f6f1ea8c466afba5f41aee557389fead90faa6c293c6971abbe56"
+    },
+    {
+      "vintage": 2008,
+      "kind": "performance",
+      "filename": "sample_perf_2008.txt",
+      "bytes": 281381854,
+      "sha256": "698fd969075619202d12b4e4a85e29d660d18df44c7535fa28ee215a35368c66"
+    },
+    {
+      "vintage": 2009,
+      "kind": "origination",
+      "filename": "sample_orig_2009.txt",
+      "bytes": 6350556,
+      "sha256": "cc7171e7bfeb7ceb1e6b1afa4586f365828bb12b0f4e51947191600cb44e89fe"
+    },
+    {
+      "vintage": 2009,
+      "kind": "performance",
+      "filename": "sample_perf_2009.txt",
+      "bytes": 357517042,
+      "sha256": "01c7707a647fbc4a133223f05b61369433efa63a84832aae8a39da1851115c81"
+    },
+    {
+      "vintage": 2010,
+      "kind": "origination",
+      "filename": "sample_orig_2010.txt",
+      "bytes": 6451088,
+      "sha256": "769ab58be6a4f198f0a38342c1f7bc63f09ae4e3a713ea235ac4234664e0a2e9"
+    },
+    {
+      "vintage": 2010,
+      "kind": "performance",
+      "filename": "sample_perf_2010.txt",
+      "bytes": 390585485,
+      "sha256": "a4a4836fec9890a927235beb4c7ec031ec56af4465f9597a96d88e0ea03b15fd"
+    },
+    {
+      "vintage": 2016,
+      "kind": "origination",
+      "filename": "sample_orig_2016.txt",
+      "bytes": 6273541,
+      "sha256": "cec677601cb730681f132fb46fcfe4bcab605ae73d10afff21aa37cc1a011f70"
+    },
+    {
+      "vintage": 2016,
+      "kind": "performance",
+      "filename": "sample_perf_2016.txt",
+      "bytes": 384869649,
+      "sha256": "be8043838e8fc51f97634c199c66cdb547ed543e5e80a3fd838c97c7b6a438ce"
+    },
+    {
+      "vintage": 2019,
+      "kind": "origination",
+      "filename": "sample_orig_2019.txt",
+      "bytes": 6378356,
+      "sha256": "708bbfe7df22967c3014fc30de77aa063e52eda75dfd684706d28cbe72c48d14"
+    },
+    {
+      "vintage": 2019,
+      "kind": "performance",
+      "filename": "sample_perf_2019.txt",
+      "bytes": 226717332,
+      "sha256": "7e930d26752afbf30bd6a416feb2ae953bb5efdfe9b7e14370064911dc8e2ac0"
+    },
+    {
+      "vintage": 2020,
+      "kind": "origination",
+      "filename": "sample_orig_2020.txt",
+      "bytes": 6227976,
+      "sha256": "a42c5aacd7aacd26ea9b06366f657c20475a4c779d9671ffa2ffc86d40d02c13"
+    },
+    {
+      "vintage": 2020,
+      "kind": "performance",
+      "filename": "sample_perf_2020.txt",
+      "bytes": 296453997,
+      "sha256": "da2a1dba01e92589bf5d8170317f67bcbcb7254b25bc28a28cf84f893e517353"
+    },
+    {
+      "vintage": 2022,
+      "kind": "origination",
+      "filename": "sample_orig_2022.txt",
+      "bytes": 6337076,
+      "sha256": "516ac467edf64db4b4f16bd67bbe69424999205faf9b3a3df383820f43b19d9e"
+    },
+    {
+      "vintage": 2022,
+      "kind": "performance",
+      "filename": "sample_perf_2022.txt",
+      "bytes": 249295612,
+      "sha256": "a65e4532242cd12f282f63eb0b5dd95cbced4f05f960c167b4a5fd74bc034694"
+    }
+  ]
+}
